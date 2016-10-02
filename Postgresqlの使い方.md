@@ -16,11 +16,17 @@
 ##コマンド  
 1. create  
 　①テーブルの作成
-　　create table テーブル名 (カラム名 データ型,カラム名 データ型　・・・);  
-```例）
+　　create table テーブル名 (カラム名 データ型 [制約],カラム名 データ型　・・・);  
+　　※制約はあってもなくてもよい
+``` 
+例）
 create table posts (
-
-title varchar(255), body text);  
+  id serial primary key,
+  title varchar(255) not null,
+  body text check(length(body)) > 5,
+  is_draft boolean default TRUE,
+  created timestamp default statement_timestamp()
+);  
 ```
 2. alter    
 　①テーブル名の変更    
