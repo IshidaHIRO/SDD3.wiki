@@ -1,16 +1,42 @@
+##参照サイト
+* ホームページ  
+  https://www.postgresql.org/
 
-・バックスラ
+* マニュアル  
+  http://www.postgresql.jp/document/9.4/html/
 
-\dt　：　テーブル一覧を表示  
-\d テーブル名　：　テーブル内容を表示  
+##バックスラ
 
+|コマンド|実行結果|備考|
+|:--|:--|:--|
+|\dt|テーブル一覧を表示||
+|\d テーブル名|テーブル内容を表示||
+|\i sqlファイル名|sqlファイルの実行|[sqlファイルの実行を参照](#sqlファイルの実行)|
 
-・コマンド
-　* create
+##コマンド  
+1. create  
+　①テーブルの作成
+　　create table テーブル名 (カラム名 データ型,カラム名 データ型　・・・);  
+```例）
+create table posts (
 
-　* alter
-　　テーブル名の変更
-　　alter table 変更前の名前 rename to 変更後の名前  
-　　例） alter table 
+title varchar(255), body text);  
+```
+2. alter    
+　①テーブル名の変更    
+　　alter table 変更前の名前 rename to 変更後の名前    
+　　　例） alter table         
 
+3. drop
+　①テーブル削除
+　　drop table テーブル名  
+　　例）drop table myposts
 
+##sqlファイルの実行  
+1. sqlファイルの実行  
+　sqlファイルに書いたコマンドを実行できる。  
+
+``` 
+ \i sqlファイル名     
+ 例）\i commands.sql  
+```
