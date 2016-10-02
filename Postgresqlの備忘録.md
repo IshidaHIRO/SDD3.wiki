@@ -5,6 +5,9 @@
 * マニュアル  
   http://www.postgresql.jp/document/9.4/html/
 
+##Postgresqlの開始方法
+psqlと入力する。
+
 ##バックスラ
 
 |コマンド|実行結果|備考|
