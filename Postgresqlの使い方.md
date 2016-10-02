@@ -16,7 +16,7 @@
 |\q|終了||
 
 ##コマンド  
-1. create  
+###1. create  
 　①テーブルの作成  
 　　create table テーブル名 (カラム名 データ型 [制約],カラム名 データ型　・・・);  
 　　※制約は任意  
@@ -34,16 +34,18 @@ create table posts (
   ・制約  
     not null, unique, check, default, primary key  
 
-2. alter    
+###2. alter    
 　①テーブル名の変更    
 　　alter table 変更前の名前 rename to 変更後の名前    
-　　　例） alter table         
 
-3. drop
-　①テーブル削除
-　　drop table テーブル名  
-　　例）drop table myposts
+　②カラム追加   
+　　alter table テーブル名  add column 項目名 データ型 制約    
 
+###3. drop  
+　①テーブル削除  
+　　drop table テーブル名    
+　　例）drop table myposts    
+ 
 ##sqlファイルの実行  
 1. sqlファイルの実行  
 　sqlファイルに書いたコマンドを実行できる。  
