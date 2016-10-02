@@ -54,3 +54,11 @@ create table posts (
  \i sqlファイル名     
  例）\i commands.sql  
 ```
+
+```
+commands.sqlの例（create文）   
+create table posts (   
+  id serial primary key,   
+  title varchar(255)   
+);     
+```
