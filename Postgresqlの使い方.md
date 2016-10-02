@@ -15,19 +15,23 @@
 
 ##コマンド  
 1. create  
-　①テーブルの作成
+　①テーブルの作成  
 　　create table テーブル名 (カラム名 データ型 [制約],カラム名 データ型　・・・);  
-　　※制約はあってもなくてもよい
+　　※制約はあってもなくてもよい  
 ``` 
 例）
 create table posts (
   id serial primary key,
   title varchar(255) not null,
   body text check(length(body)) > 5,
+  footer text ,
   is_draft boolean default TRUE,
   created timestamp default statement_timestamp()
 );  
 ```
+  ・制約  
+    not null, unique, check, default, primary key  
+
 2. alter    
 　①テーブル名の変更    
 　　alter table 変更前の名前 rename to 変更後の名前    
