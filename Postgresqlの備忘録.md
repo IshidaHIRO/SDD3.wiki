@@ -7,7 +7,8 @@
 
 ##Postgresqlの起動方法
 psql　で起動してもscaffoldで作成したテーブルが見れないが、    
-bin/rails db　で起動すると見られる。
+bin/rails db　で起動すると見られる。   
+bin/rails db　で起動すると、プロンプトがSDD3_developmentになる。
 
 
 ##バックスラ
@@ -82,6 +83,7 @@ PG::DuplicateTable: ERROR:  relation "products" already exists
 ```
 * 解決方法    
 テーブルがすでにあるのでいったん削除してから再度migrateする。   
+
 1. bin/rails db
 1. drop table テーブル名;
 1. bin/rake db:migrate
