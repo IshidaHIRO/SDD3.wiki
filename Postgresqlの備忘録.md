@@ -67,3 +67,23 @@ create table posts (
   title varchar(255)   
 );     
 ```
+
+##エラー対応
+###db:migrateエラー
+* Duplicateエラー
+` bin/rake db:migrate `
+でマイグレートすると下記エラーが発生する   
+```
+rake aborted!
+StandardError: An error has occurred, this and all later migrations canceled:
+
+PG::DuplicateTable: ERROR:  relation "products" already exists
+: CREATE TABLE "products" ("id" ser.....
+```
+* 解決方法
+テーブルがすでにあるのでいったん削除してから再度migrateする。
+1. bin/rails db　
+2. drop table テーブル名;
+3. bin/rake db:migrate
+
+
