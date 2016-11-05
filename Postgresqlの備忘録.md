@@ -6,7 +6,9 @@
   http://www.postgresql.jp/document/9.4/html/
 
 ##Postgresqlの起動方法
-psql
+psql　で起動してもscaffoldで作成したテーブルが見れないが、    
+bin/rails db　で起動すると見られる。
+
 
 ##バックスラ
 
