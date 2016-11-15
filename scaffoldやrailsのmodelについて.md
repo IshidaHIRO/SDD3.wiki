@@ -8,11 +8,11 @@
 
 ### scaffoldを使用したモデル（テーブル）の生成や削除のコマンド
 ### ローカルやheroku上のDBへのマイグレーション
-* #90
+* [#90](https://github.com/IshidaHIRO/SDD3/pull/90)
 
 ### 生成されたモデルを使用してDBのデータを使用する
 * モデル生成時点で基本的なCRUD処理のメソッドは生成済みでそれを用いる
-* 参考ソース： 4287ae0
+* 参考ソース： [4287ae0](https://github.com/IshidaHIRO/SDD3/commit/4287ae0d91e5fff631cb4de9d2e90c23dcbd8424)
 * メソッド例
   * all：テーブル全抽出
   * where：条件を指定して抽出
