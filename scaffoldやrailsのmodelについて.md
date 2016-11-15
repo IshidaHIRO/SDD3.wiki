@@ -23,7 +23,7 @@
 [Rails4 db:migrateでid以外のカラムにプライマリキーの設定を行う](http://blog.takanabe.tokyo/2014/11/30/47/)
 * railsのモデル作成時に指定可能なカラム型が定まっている（DBMSの違いを吸収してくれる）  
 [Railsドキュメント - railsコマンド(rails)](http://railsdoc.com/rails)
-* Travisからherokuへ自動デプロイする場合は.travis.ymlにマイグレーションコマンドの追記が必要
+* Travisからherokuへ自動デプロイする場合は.travis.ymlにマイグレーションコマンドの追記が必要  
 [Heroku Deployment - Running Commands](https://docs.travis-ci.com/user/deployment/heroku/#Running-Commands)
 * 1対多のリレーション指定にはhas_manyとbelongs_toを使用する  
 [Rails4で1対多のリレーションをモデルに実装する](http://ruby-rails.hatenadiary.com/entry/20141203/1417601540)
