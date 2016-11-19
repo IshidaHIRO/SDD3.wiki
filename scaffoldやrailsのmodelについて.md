@@ -9,6 +9,7 @@
 ### scaffoldを使用したモデル（テーブル）の生成や削除のコマンド
 ### ローカルやheroku上のDBへのマイグレーション
 * [#90](https://github.com/IshidaHIRO/SDD3/pull/90)
+* [#116（カラムの追加・削除）](https://github.com/IshidaHIRO/SDD3/issues/116)
 
 ### 生成されたモデルを使用してDBのデータを使用する
 * モデル生成時点で基本的なCRUD処理のメソッドは生成済みでそれを用いる
